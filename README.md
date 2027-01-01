@@ -57,3 +57,9 @@ Tap **Touch · Layout** for automatic, stacked, left or right keyboard and keybo
 Hold keys for host-controlled repeat. Combine up to six regular keys plus modifiers, or tap modifiers for sticky operation. Edit offers common shortcuts. Select a computer profile for modifier labels and shortcut conventions. Profiles share the US character layout. Lock indicators require host LED feedback.
 
 Layout checks use simulated dimensions on Android. Physical tablet ergonomics remain unverified.
+
+## 0.5.0 · Media, number pad and desk use
+
+Open **Tools** for the number pad, media presets and power controls. The numeric pad sends number-row digits so it works regardless of Num Lock. Media shortcuts target the focused player. Choose a matching preset before use. Player shortcuts are the default. Optional system volume and transport require a host that recognizes Bluetooth consumer controls. Hosts that cached an older Bluetooth descriptor may need to pair again. The test PC retained the previous descriptor, so global media keys are experimental.
+
+Devices offers saved names, favorites and a switch to another paired computer. Profiles and pointer speed follow the connected computer. Stay awake is optional. Idle dimming resets on touch and leaving Touch restores normal brightness.
