@@ -43,3 +43,9 @@ On Linux, a paired but untrusted phone may need approval for each incoming conne
 Touch uses Android’s Bluetooth and foreground-service APIs. The APK does not request Internet access. The last host address and preferences stay on the phone. Input goes to the connected device. Check its name before typing. Pairing records are managed by Android and the computer.
 
 This repository distributes APKs and documentation. It does not contain application source or signing keys.
+
+## 0.3.0 · Trackpad tuning
+
+Open Gestures → Tuning for separate horizontal, vertical, wheel and momentum adjustments. Pointer motion accounts for display density. Acceleration, edge filtering, momentum, double-tap dragging and drag lock are opt-in. Hold Left until it says Unlock, then lift and move across multiple strokes. Tap Unlock or tap the pad to release. Touch the pad to stop a moving scroll.
+
+The Android 15 phone and Linux PC test exercises Bluetooth events with simulated touches. Tune feel and edge rejection on your own display.
