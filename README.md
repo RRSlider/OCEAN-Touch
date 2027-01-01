@@ -49,3 +49,11 @@ This repository distributes APKs and documentation. It does not contain applicat
 Open Gestures → Tuning for separate horizontal, vertical, wheel and momentum adjustments. Pointer motion accounts for display density. Acceleration, edge filtering, momentum, double-tap dragging and drag lock are opt-in. Hold Left until it says Unlock, then lift and move across multiple strokes. Tap Unlock or tap the pad to release. Touch the pad to stop a moving scroll.
 
 The Android 15 phone and Linux PC test exercises Bluetooth events with simulated touches. Tune feel and edge rejection on your own display.
+
+## 0.4.0 · Keyboard and tablet layouts
+
+Tap **Touch · Layout** for automatic, stacked, left or right keyboard and keyboard-only modes. The automatic split begins at 840 dp. Manual splits need 720 dp. Choose the keyboard share and save layout separately by orientation. Larger windows add function, number and editing rows.
+
+Hold keys for host-controlled repeat. Combine up to six regular keys plus modifiers, or tap modifiers for sticky operation. Edit offers common shortcuts. Select a computer profile for modifier labels and shortcut conventions. Profiles share the US character layout. Lock indicators require host LED feedback.
+
+Layout checks use simulated dimensions on Android. Physical tablet ergonomics remain unverified.
