@@ -30,7 +30,7 @@ Choose **Gestures** to disable individual shortcuts, reverse scrolling or adjust
 
 ## Keyboard
 
-Tap **Keyboard** to keep a smaller trackpad above the keys. Tap a modifier such as Ctrl or Shift and then a key. Modifiers clear after each keystroke. **Fn** opens F1–F12 and navigation keys. Key labels assume a US keyboard layout. The host's layout controls the characters you actually type.
+Tap **Keyboard** to keep a smaller trackpad above the keys. Tap a modifier such as Ctrl or Shift and then a key. Tap modifiers for a single keystroke or hold them for chords. **Fn** opens F1–F12 and navigation keys. Key labels assume a US keyboard layout. The host's layout controls the characters you actually type.
 
 ## Reconnecting
 
@@ -63,3 +63,13 @@ Layout checks use simulated dimensions on Android. Physical tablet ergonomics re
 Open **Tools** for the number pad, media presets and power controls. The numeric pad sends number-row digits so it works regardless of Num Lock. Media shortcuts target the focused player. Choose a matching preset before use. Player shortcuts are the default. Optional system volume and transport require a host that recognizes Bluetooth consumer controls. Hosts that cached an older Bluetooth descriptor may need to pair again. The test PC retained the previous descriptor, so global media keys are experimental.
 
 Devices offers saved names, favorites and a switch to another paired computer. Profiles and pointer speed follow the connected computer. Stay awake is optional. Idle dimming resets on touch and leaving Touch restores normal brightness.
+
+## 0.6.0 · Custom panels and Bluetooth handoff
+
+Open Tools → Custom panels. Switch between three pages for editing, desktop and media. Tap Edit, then tap a tile to customize its label, symbol, color, width and shortcut. Long-press in Edit and drop onto another tile to swap positions. Leave Edit to send keys. Use the confirmation option for shortcuts that change or close documents.
+
+Export and import use Android’s document picker. A panel file contains button definitions only. Import replaces your panels after confirmation. Check shortcuts before using an imported layout. Files cannot run code or send input on load.
+
+Touch now separates the Bluetooth connection lifecycle from its keyboard and mouse reports. A signature-protected release request lets a future companion relinquish Touch’s Bluetooth session. The test uses a separately installed signed test helper. No gamepad app is included.
+
+Tested on one Android 15 phone with a Linux host. Other operating systems, switching between different physical computers and real tablet use still need testing.
