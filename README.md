@@ -1,0 +1,45 @@
+# OCEAN Touch
+
+Use an Android phone as a **Bluetooth mouse, trackpad and keyboard**. Touch sends standard Bluetooth HID input directly to a paired computer. No companion server, account, Wi-Fi or USB connection is needed.
+
+[Download OCEAN Touch for Android](https://github.com/RRSlider/OCEAN-Touch/releases/latest/download/OCEAN-Touch.apk) · [Releases](https://github.com/RRSlider/OCEAN-Touch/releases)
+
+## Set up
+
+1. Use Android 12 or later with Bluetooth HID Device support. The computer must support classic Bluetooth input devices. Some Android builds omit the HID Device profile.
+2. Install the signed APK, turn on Bluetooth and open Touch. Allow Nearby devices. Notifications show the connection state and provide a Stop action.
+3. Choose **Devices → Pair a new computer → Make visible**. Select the phone in the computer’s Bluetooth settings. Verify the pairing numbers on both devices before confirming.
+4. If already paired, choose the computer under **Devices**. Accept any Bluetooth input prompt on the computer. The status line shows the connected computer.
+5. Try the pointer and keyboard in an empty text editor. On shared computers, disconnect when finished.
+
+## Trackpad
+
+| Gesture | Action |
+|---|---|
+| Slide one finger | Move the pointer |
+| Tap or double-tap | Click or double-click |
+| Hold, then move | Drag until you lift |
+| Two-finger tap | Right click |
+| Slide two fingers up or down | Scroll |
+| Slide two fingers sideways | Horizontal scroll using Shift and the wheel |
+| Pinch or spread two fingers | Zoom using Ctrl and the wheel |
+| Three-finger tap | Middle click |
+| Three-finger swipe left or right | Back or forward using Alt and an arrow key |
+
+Choose **Gestures** to disable individual shortcuts, reverse scrolling or adjust pointer speed. Applications interpret modifier shortcuts differently. For example, horizontal scrolling may behave like vertical scrolling in some programs.
+
+## Keyboard
+
+Tap **Keyboard** to keep a smaller trackpad above the keys. Tap a modifier such as Ctrl or Shift and then a key. Modifiers clear after each keystroke. **Fn** opens F1–F12 and navigation keys. Key labels assume a US keyboard layout. The host's layout controls the characters you actually type.
+
+## Reconnecting
+
+Touch remembers the last successfully connected host. With automatic reconnection enabled it retries on startup and after a dropped link, with increasing delays and a seven-attempt limit. Use **Devices** to retry manually or switch off automatic reconnection. Disconnect from the phone to pause retries. **Stop** ends the service. Reopening Touch starts it again.
+
+On Linux, a paired but untrusted phone may need approval for each incoming connection. Only mark your own phone trusted if you are comfortable allowing other Bluetooth services as well. If the computer does not accept incoming connections, connect to the phone from the computer's Bluetooth settings while Touch is open.
+
+## Privacy and distribution
+
+Touch uses Android’s Bluetooth and foreground-service APIs. The APK does not request Internet access. The last host address and preferences stay on the phone. Input goes to the connected device. Check its name before typing. Pairing records are managed by Android and the computer.
+
+This repository distributes APKs and documentation. It does not contain application source or signing keys.
