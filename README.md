@@ -108,3 +108,12 @@ Tested on a Samsung SM-X810 with a Linux PC over Bluetooth. Verified mode select
 - Android 12 or newer with Bluetooth HID Device support. The APK is signed for in-place updates. No desktop receiver or account required.
 
 Verified on a Samsung SM-X810 paired with Linux over Bluetooth. Checked mode controls, divider resizing in both directions, the gesture guide, theme switching, desktop and compact key sizing, typing, mouse clicks, pointer movement and scrolling.
+
+## 1.0.1 · Menus and editors
+
+- Bluetooth, saved device names, pointer tuning, shortcuts, media controls and keyboard pickers now use Touch's theme and text size.
+- A checkmark identifies the current choice. Scroll through longer lists without losing the close button. Back and × dismiss a prompt.
+- The custom panel editor uses themed pickers for actions, keys, colors, symbols and widths. Save commits the edit. Cancel leaves the button unchanged.
+- Android still handles Bluetooth permissions, pairing confirmation and file selection.
+
+Tested on a Samsung SM-X810 over Bluetooth with a Linux PC. Passed 29 dialog checks including custom tile cancellation, plus typing, scrolling, clicking and pointer movement.
