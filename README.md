@@ -76,8 +76,14 @@ Tested on one Android 15 phone with a Linux host. See 0.7.0 for tablet testing. 
 
 ## 0.7.0 · Desktop QWERTY and PC-98 controls
 
-- Tap **Touch · Layout → Keyboard style** to choose Automatic, Compact, Desktop QWERTY or PC-98. Automatic uses a seven-row desktop keyboard with direct punctuation, function keys, navigation and modifiers when space permits. Narrow views fall back to smaller layouts. Key heights adjust for the system bars and available window.
+- Tap **Touch · Layout → Keyboard style** to choose Automatic, Compact, Desktop QWERTY or PC-98 (removed in 0.7.1). Automatic uses a seven-row desktop keyboard with direct punctuation, function keys, navigation and modifiers when space permits. Narrow views fall back to smaller layouts. Key heights adjust for the system bars and available window.
 - **PC-98** dedicates the screen to an eight-way numeric keypad, 0 and 5, Num Lock, Z/X/C, momentary Shift and Ctrl, Space, Enter, Tab, Escape and F1–F10. Tap QWERTY to return to Automatic. The keys send standard Bluetooth keyboard usages. Check Num Lock and mappings in the target emulator.
 - Use the Gamepad button to hand the Bluetooth connection to OCEAN Gamepad when installed. Both apps remain separate. The shared Bluetooth descriptor may require re-pairing a previously cached Touch-only connection.
 
 Tested with a Samsung SM-X810 on Android 17 and a Linux PC. Checks covered the split keyboard, mouse movement, clicks, scrolling, text, keypad and simultaneous key releases. No PC-98 games or emulator are bundled. In-game compatibility is unverified.
+
+## 0.7.1 · General-purpose tablet keyboard
+
+Touch now focuses on typing and trackpad controls. The desktop keyboard's Layout button opens the layout menu. The available keyboard styles are Automatic, Compact and Desktop QWERTY. Existing PC-98 selections return to Automatic on upgrade. Emulator keypad controls remain available in OCEAN Gamepad.
+
+Verified on an Android 17 Samsung tablet paired to a Linux PC, including compact and desktop sizing, text entry, pointer movement, clicking and scrolling.
