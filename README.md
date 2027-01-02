@@ -30,11 +30,11 @@ Choose **Gestures** to disable individual shortcuts, reverse scrolling or adjust
 
 ## Keyboard
 
-Tap **Keyboard** to keep a smaller trackpad above the keys. Tap a modifier such as Ctrl or Shift and then a key. Tap modifiers for a single keystroke or hold them for chords. **Fn** opens F1–F12 and navigation keys. Key labels assume a US keyboard layout. The host's layout controls the characters you actually type.
+Tap **Both** to keep a trackpad beside or above the keys. Tap a modifier such as Ctrl or Shift and then a key. Tap modifiers for a single keystroke or hold them for chords. **Fn** opens F1–F12 and navigation keys. Key labels assume a US keyboard layout. The host's layout controls the characters you actually type.
 
 ## Reconnecting
 
-Touch remembers the last successfully connected host. With automatic reconnection enabled it retries on startup and after a dropped link, with increasing delays and a seven-attempt limit. Use **Devices** to retry manually or switch off automatic reconnection. Disconnect from the phone to pause retries. **Stop** ends the service. Reopening Touch starts it again.
+Touch remembers the last successfully connected host. With automatic reconnection enabled it retries on startup and after a dropped link, with increasing delays and a seven-attempt limit. Use **Devices** to retry manually or switch off automatic reconnection. Disconnect from the phone to pause retries. **Disconnect** closes Touch and ends the service. Reopening Touch starts it again.
 
 On Linux, a paired but untrusted phone may need approval for each incoming connection. Only mark your own phone trusted if you are comfortable allowing other Bluetooth services as well. If the computer does not accept incoming connections, connect to the phone from the computer's Bluetooth settings while Touch is open.
 
@@ -52,7 +52,7 @@ The Android 15 phone and Linux PC test exercises Bluetooth events with simulated
 
 ## 0.4.0 · Keyboard and tablet layouts
 
-Tap **Touch · Layout** for automatic, stacked, left or right keyboard and keyboard-only modes. The automatic split begins at 840 dp. Manual splits need 720 dp. Choose the keyboard share and save layout separately by orientation. Larger windows add function, number and editing rows.
+Tap **Layout** for automatic, stacked, left or right keyboard and keyboard-only modes. The automatic split begins at 840 dp. Manual splits need 720 dp. Choose the keyboard share and save layout separately by orientation. Larger windows add function, number and editing rows.
 
 Hold keys for host-controlled repeat. Combine up to six regular keys plus modifiers, or tap modifiers for sticky operation. Edit offers common shortcuts. Select a computer profile for modifier labels and shortcut conventions. Profiles share the US character layout. Lock indicators require host LED feedback.
 
@@ -60,13 +60,13 @@ Layout checks use simulated dimensions on Android. See 0.7.0 for physical tablet
 
 ## 0.5.0 · Media, number pad and desk use
 
-Open **Tools** for the number pad, media presets and power controls. The numeric pad sends number-row digits so it works regardless of Num Lock. Media shortcuts target the focused player. Choose a matching preset before use. Player shortcuts are the default. Optional system volume and transport require a host that recognizes Bluetooth consumer controls. Hosts that cached an older Bluetooth descriptor may need to pair again. The test PC retained the previous descriptor, so global media keys are experimental.
+Open **Shortcuts** for the number pad and media presets. Power controls are in **Settings**. The numeric pad sends number-row digits so it works regardless of Num Lock. Media shortcuts target the focused player. Choose a matching preset before use. Player shortcuts are the default. Optional system volume and transport require a host that recognizes Bluetooth consumer controls. Hosts that cached an older Bluetooth descriptor may need to pair again. The test PC retained the previous descriptor, so global media keys are experimental.
 
 Devices offers saved names, favorites and a switch to another paired computer. Profiles and pointer speed follow the connected computer. Stay awake is optional. Idle dimming resets on touch and leaving Touch restores normal brightness.
 
 ## 0.6.0 · Custom panels and Bluetooth handoff
 
-Open Tools → Custom panels. Switch between three pages for editing, desktop and media. Tap Edit, then tap a tile to customize its label, symbol, color, width and shortcut. Long-press in Edit and drop onto another tile to swap positions. Leave Edit to send keys. Use the confirmation option for shortcuts that change or close documents.
+Open Shortcuts → Custom panels. Switch between three pages for editing, desktop and media. Tap Edit, then tap a tile to customize its label, symbol, color, width and shortcut. Long-press in Edit and drop onto another tile to swap positions. Leave Edit to send keys. Use the confirmation option for shortcuts that change or close documents.
 
 Export and import use Android’s document picker. A panel file contains button definitions only. Import replaces your panels after confirmation. Check shortcuts before using an imported layout. Files cannot run code or send input on load.
 
@@ -76,7 +76,7 @@ Tested on one Android 15 phone with a Linux host. See 0.7.0 for tablet testing. 
 
 ## 0.7.0 · Desktop QWERTY and PC-98 controls
 
-- Tap **Touch · Layout → Keyboard style** to choose Automatic, Compact, Desktop QWERTY or PC-98 (removed in 0.7.1). Automatic uses a seven-row desktop keyboard with direct punctuation, function keys, navigation and modifiers when space permits. Narrow views fall back to smaller layouts. Key heights adjust for the system bars and available window.
+- Tap **Layout → Keyboard style** to choose Automatic, Compact, Desktop QWERTY or PC-98 (removed in 0.7.1). Automatic uses a seven-row desktop keyboard with direct punctuation, function keys, navigation and modifiers when space permits. Narrow views fall back to smaller layouts. Key heights adjust for the system bars and available window.
 - **PC-98** dedicates the screen to an eight-way numeric keypad, 0 and 5, Num Lock, Z/X/C, momentary Shift and Ctrl, Space, Enter, Tab, Escape and F1–F10. Tap QWERTY to return to Automatic. The keys send standard Bluetooth keyboard usages. Check Num Lock and mappings in the target emulator.
 - Use the Gamepad button to hand the Bluetooth connection to OCEAN Gamepad when installed. Both apps remain separate. The shared Bluetooth descriptor may require re-pairing a previously cached Touch-only connection.
 
@@ -87,3 +87,13 @@ Tested with a Samsung SM-X810 on Android 17 and a Linux PC. Checks covered the s
 Touch now focuses on typing and trackpad controls. The desktop keyboard's Layout button opens the layout menu. The available keyboard styles are Automatic, Compact and Desktop QWERTY. Existing PC-98 selections return to Automatic on upgrade. Emulator keypad controls remain available in OCEAN Gamepad.
 
 Verified on an Android 17 Samsung tablet paired to a Linux PC, including compact and desktop sizing, text entry, pointer movement, clicking and scrolling.
+
+## 0.8.0 · Choose your workspace
+
+- **Mouse only**, **Both** and **Keyboard only** switch the visible controls. Touch remembers your choice. The Bluetooth device continues to offer both mouse and keyboard.
+- **Layout** changes keyboard style, placement and width. On tablets, use Both to work side by side.
+- **Shortcuts** opens media, number pad and custom panels. **Settings** includes the illustrated gesture guide, pointer tuning, power options and separate resets for pointer, keyboard and display/media preferences.
+- **Devices** manages connections. **Disconnect** closes Touch and ends its Bluetooth service. **Fullscreen** hides Android system bars while keeping the exit control available.
+- A skippable setup guide appears once with this update. Reopen it in Settings.
+
+Tested on a Samsung SM-X810 with a Linux PC over Bluetooth. Verified mode selection, fullscreen, the gesture guide, split sizing, compact and desktop keyboards, pointer movement, clicking, scrolling and typing.
