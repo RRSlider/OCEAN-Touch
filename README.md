@@ -1,6 +1,6 @@
 # OCEAN Touch
 
-Use an Android phone as a **Bluetooth mouse, trackpad and keyboard**. Touch sends standard Bluetooth HID input directly to a paired computer. No companion server, account, Wi-Fi or USB connection is needed.
+Use an Android phone or tablet as a **Bluetooth mouse, trackpad and keyboard**. Touch sends standard Bluetooth HID input directly to a paired computer. No companion server, account, Wi-Fi or USB connection is needed.
 
 [Download OCEAN Touch for Android](https://github.com/RRSlider/OCEAN-Touch/releases/latest/download/OCEAN-Touch.apk) · [Releases](https://github.com/RRSlider/OCEAN-Touch/releases)
 
@@ -56,7 +56,7 @@ Tap **Touch · Layout** for automatic, stacked, left or right keyboard and keybo
 
 Hold keys for host-controlled repeat. Combine up to six regular keys plus modifiers, or tap modifiers for sticky operation. Edit offers common shortcuts. Select a computer profile for modifier labels and shortcut conventions. Profiles share the US character layout. Lock indicators require host LED feedback.
 
-Layout checks use simulated dimensions on Android. Physical tablet ergonomics remain unverified.
+Layout checks use simulated dimensions on Android. See 0.7.0 for physical tablet tests.
 
 ## 0.5.0 · Media, number pad and desk use
 
@@ -72,4 +72,12 @@ Export and import use Android’s document picker. A panel file contains button 
 
 Touch now separates the Bluetooth connection lifecycle from its keyboard and mouse reports. A signature-protected release request lets a future companion relinquish Touch’s Bluetooth session. The test uses a separately installed signed test helper. No gamepad app is included.
 
-Tested on one Android 15 phone with a Linux host. Other operating systems, switching between different physical computers and real tablet use still need testing.
+Tested on one Android 15 phone with a Linux host. See 0.7.0 for tablet testing. Other operating systems and switching between physical computers still need testing.
+
+## 0.7.0 · Desktop QWERTY and PC-98 controls
+
+- Tap **Touch · Layout → Keyboard style** to choose Automatic, Compact, Desktop QWERTY or PC-98. Automatic uses a seven-row desktop keyboard with direct punctuation, function keys, navigation and modifiers when space permits. Narrow views fall back to smaller layouts. Key heights adjust for the system bars and available window.
+- **PC-98** dedicates the screen to an eight-way numeric keypad, 0 and 5, Num Lock, Z/X/C, momentary Shift and Ctrl, Space, Enter, Tab, Escape and F1–F10. Tap QWERTY to return to Automatic. The keys send standard Bluetooth keyboard usages. Check Num Lock and mappings in the target emulator.
+- Use the Gamepad button to hand the Bluetooth connection to OCEAN Gamepad when installed. Both apps remain separate. The shared Bluetooth descriptor may require re-pairing a previously cached Touch-only connection.
+
+Tested with a Samsung SM-X810 on Android 17 and a Linux PC. Checks covered the split keyboard, mouse movement, clicks, scrolling, text, keypad and simultaneous key releases. No PC-98 games or emulator are bundled. In-game compatibility is unverified.
