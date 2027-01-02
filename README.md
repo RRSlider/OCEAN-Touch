@@ -126,3 +126,10 @@ Tested on a Samsung SM-X810 over Bluetooth with a Linux PC. Passed 29 dialog che
 - Shortcuts → Shortcut sequences offers six editable slots with up to 24 comma-separated physical key combinations each. Use Preview to confirm before running. Saved sequences remain on this device.
 
 Tested on a Samsung SM-X810 and Linux over Bluetooth. The PC received sample text and a two-step sequence. Mapping checks used sample characters, not a real multilingual desktop or private clipboard.
+
+## 1.2.0 · Air mouse, presentations and pen input
+
+- Shortcuts → Presentation and air mouse adds a hold-to-point gyroscope, adjustable pointer speed and left/right clicks. Release to stop. Requires a gyroscope.
+- Slide controls send Page Up, Page Down, F5, Esc, B and Shift+F5. Focus your presentation first. Application shortcuts vary.
+- Enable stylus mode in Settings to move on hover, drag on contact and right-click with a supported barrel button. Write to computer uses the Android keyboard’s handwriting input when available. Review the recognized text before sending.
+- Samsung SM-X810 and Linux Bluetooth checks covered live gyro samples, simulated pointer and pen events, and Page Down received by the PC. Physical pen and handwriting accuracy were not tested.
