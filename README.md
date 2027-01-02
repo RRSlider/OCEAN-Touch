@@ -40,7 +40,7 @@ On Linux, a paired but untrusted phone may need approval for each incoming conne
 
 ## Privacy and distribution
 
-Touch uses Android’s Bluetooth and foreground-service APIs. The APK does not request Internet access. The last host address and preferences stay on the phone. Input goes to the connected device. Check its name before typing. Pairing records are managed by Android and the computer.
+Touch uses Android’s Bluetooth and foreground-service APIs. Starting with 1.3.0, Touch requests Internet permission for optional GitHub release checks. Automatic checks are off by default. Checks send no typed text, clipboard contents or device names. GitHub receives ordinary HTTPS connection information. The last host address and preferences stay on the phone. Input goes to the connected device. Check its name before typing. Pairing records are managed by Android and the computer.
 
 This repository distributes APKs and documentation. It does not contain application source or signing keys.
 
@@ -133,3 +133,11 @@ Tested on a Samsung SM-X810 and Linux over Bluetooth. The PC received sample tex
 - Slide controls send Page Up, Page Down, F5, Esc, B and Shift+F5. Focus your presentation first. Application shortcuts vary.
 - Enable stylus mode in Settings to move on hover, drag on contact and right-click with a supported barrel button. Write to computer uses the Android keyboard’s handwriting input when available. Review the recognized text before sending.
 - Samsung SM-X810 and Linux Bluetooth checks covered live gyro samples, simulated pointer and pen events, and Page Down received by the PC. Physical pen and handwriting accuracy were not tested.
+
+## 1.3.0 · Backups, update checks and battery saver
+
+- **Settings → Backup and restore** saves portable preferences, appearance, custom panels and shortcut sequences to a plain JSON document. Store it privately. Bluetooth pairings, host-specific aliases and settings, clipboard contents and update preferences stay out of the backup. Review a trusted backup before replacing your current controls.
+- **Settings → Updates** checks the latest stable GitHub release. Optional launch checks are off by default. After a successful check, automatic checks wait a day. Review release notes and download from GitHub. Touch never installs packages.
+- **Battery saver** requests 60 Hz and reduces idle status polling. The display may select a different rate. Choose an idle dim delay under Display and media. Actual battery savings depend on device and workload.
+- **Guided tour** includes shortcuts to pairing, workspaces and presentation controls. Session changes cancel queued text. Bluetooth host switching filters stale connection callbacks.
+- Verified on a Galaxy Tab S9+ with a Linux PC over Bluetooth. Typing, slide navigation, pointer, scrolling, backup round trips and update checks passed.
