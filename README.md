@@ -97,3 +97,14 @@ Verified on an Android 17 Samsung tablet paired to a Linux PC, including compact
 - A skippable setup guide appears once with this update. Reopen it in Settings.
 
 Tested on a Samsung SM-X810 with a Linux PC over Bluetooth. Verified mode selection, fullscreen, the gesture guide, split sizing, compact and desktop keyboards, pointer movement, clicking, scrolling and typing.
+
+## 1.0.0 · A workspace for mouse and keyboard
+
+- Choose **Mouse only**, **Both** or **Keyboard only** in the bottom selector. The selected mode is remembered. On a wide tablet in Both, drag the dotted divider to resize the keyboard from 35% to 75%. Tap it to open Layout. Automatic split starts at 840 dp. Manual side-by-side layouts require 720 dp.
+- **Hide bars** frees up space. Tap **Show controls** or use Android Back to restore them.
+- **Layout → Keyboard sizing and previews** adjusts spacing and row height. Rows fit the available window. Key previews are off by default. Leave them off when typing sensitive text.
+- **Gestures → Gesture guide** demonstrates tapping, dragging, scrolling, zooming and navigation. Optional touch markers are under Settings.
+- **Settings** groups workspace, power, media, help and reset controls. Choose Dark, AMOLED or Light and Compact, Default or Large sizing. Changing appearance reopens the workspace.
+- Android 12 or newer with Bluetooth HID Device support. The APK is signed for in-place updates. No desktop receiver or account required.
+
+Verified on a Samsung SM-X810 paired with Linux over Bluetooth. Checked mode controls, divider resizing in both directions, the gesture guide, theme switching, desktop and compact key sizing, typing, mouse clicks, pointer movement and scrolling.
