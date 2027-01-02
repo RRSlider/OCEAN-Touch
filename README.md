@@ -117,3 +117,12 @@ Verified on a Samsung SM-X810 paired with Linux over Bluetooth. Checked mode con
 - Android still handles Bluetooth permissions, pairing confirmation and file selection.
 
 Tested on a Samsung SM-X810 over Bluetooth with a Linux PC. Passed 29 dialog checks including custom tile cancellation, plus typing, scrolling, clicking and pointer movement.
+
+## 1.1.0 · Text and shortcuts
+
+- Under Layout, match the computer's keyboard to US or UK English, German QWERTZ or French AZERTY. These mappings cover the main typing keys. The host determines the actual characters.
+- Shortcuts → Send clipboard text reads plain text only when tapped. Review the destination and preview before sending. Touch types into the focused window via Bluetooth, one character at a time. Tap the workspace to stop. Clipboard text is never saved by Touch.
+- Supports one line of up to 2,000 mapped characters. Unsupported text, dead keys and line breaks are rejected before sending. Check Caps Lock and keyboard language first.
+- Shortcuts → Shortcut sequences offers six editable slots with up to 24 comma-separated physical key combinations each. Use Preview to confirm before running. Saved sequences remain on this device.
+
+Tested on a Samsung SM-X810 and Linux over Bluetooth. The PC received sample text and a two-step sequence. Mapping checks used sample characters, not a real multilingual desktop or private clipboard.
